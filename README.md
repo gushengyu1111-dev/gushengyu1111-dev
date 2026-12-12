@@ -1,24 +1,19 @@
-<h1 align="center">Hi, I’m Nathan</h1>
-<p align="center"><strong>UC San Diego student · Machine learning · Computer architecture</strong></p>
+# gushengyu
 
-I’m interested in how machines learn and how the computers that run them are built. I like building small projects where I can watch the algorithm work.
+**UC San Diego student · Machine learning · Computer architecture**
+
+I build simulations to see how learning algorithms behave. I’m also interested in how processors and memory shape the performance of the code we write.
 
 ## Featured project
 
-### Robot Navigation with Q-Learning
+[![Robot Navigation, a Java Swing Q-learning simulator. An example route avoids obstacles on a 10 by 10 grid and reaches the goal in 18 moves.](assets/robot-navigation.png)](https://github.com/gushengyu1111-dev/RobotNavigation)
 
-I built a Java Swing simulator where a robot learns to reach a goal on a 10 × 10 grid. You can redraw the obstacles, train the robot on your map, and replay both its training attempts and the route it learned.
+I built a Java Swing app where you can place and remove obstacles, train a robot on the map you made, and replay any training episode or the route it learned. Change the map and train again to see how the route changes.
 
-```mermaid
-flowchart LR
-    move["Choose a move"] --> reward["Receive a reward"]
-    reward --> update["Update the Q-table"]
-    update --> move
-```
-
-[How to run it](https://github.com/gushengyu1111-dev/RobotNavigation#how-to-run) · [Simulator source](https://github.com/gushengyu1111-dev/RobotNavigation/blob/main/RobotWindow.java)
+[View repository](https://github.com/gushengyu1111-dev/RobotNavigation) · [Run locally](https://github.com/gushengyu1111-dev/RobotNavigation#how-to-run) · [Read the simulator code](https://github.com/gushengyu1111-dev/RobotNavigation/blob/main/RobotWindow.java)
 
 ## What I’m exploring
 
-- **Machine learning** — how rewards shape what an agent learns.
-- **Computer architecture** — how processors and memory affect the speed of a program.
+| Machine learning | Computer architecture |
+| --- | --- |
+| How rewards and exploration change what an agent learns. | How processors, caches, and memory affect program performance. |
