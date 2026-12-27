@@ -1,6 +1,6 @@
 # gushengyu
 
-**UC San Diego student · Machine learning · Computer architecture**
+**UC San Diego student **
 
 I build simulations to see how learning algorithms behave. I’m also interested in how processors and memory shape the performance of the code we write.
 
